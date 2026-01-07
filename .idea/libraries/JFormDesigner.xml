@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="JFormDesigner">
+    <CLASSES />
+    <JAVADOC />
+    <SOURCES>
+      <root url="file://D:/Java/JFormDesigner" />
+    </SOURCES>
+    <jarDirectory url="file://D:/Java/JFormDesigner" recursive="false" type="SOURCES" />
+  </library>
+</component>

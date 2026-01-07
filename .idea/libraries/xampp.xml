@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="xampp">
+    <CLASSES>
+      <root url="file://D:/xampp/htdocs/xampp" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

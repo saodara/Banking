@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="apache-maven-3.9.12-bin">
+    <CLASSES>
+      <root url="jar://D:/apache-maven-3.9.12-bin.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
